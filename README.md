@@ -17,7 +17,7 @@
 
 ## 下载与安装
 
-- GitCode 直达下载：https://gitcode.com/yqs_yss/meridian-rush-release/releases/download/v0.3.0/v0.3.0.zip
+- GitCode 直达下载：https://gitcode.com/yqs_yss/meridian-rush-release/releases/download/v0.3.0/RacingDemo_ship_20261228.zip
 - GitHub 直达下载：https://github.com/youngsn-yss/meridian-rush-release/releases/download/v0.3.0/RacingDemo_ship_20261228.zip
 
 ### 安装与启动（新手 4 步）
