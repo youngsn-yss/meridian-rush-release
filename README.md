@@ -1,116 +1,62 @@
-# 极速子午线 Meridian Rush
+# 极速子午线 Meridian Rush · Official Release Mirror
 
-> **全速过弯，一路向北——街机热血与拟真手感兼具的国产赛车竞速游戏**（Windows 10 / 11 64 位）
+> **Official binary-only release repository — NO game source code is hosted here.**
+> 本仓库是「极速子午线 Meridian Rush」的 **GitHub 官方纯发行下载仓**（仅提供安装包与自动更新数据，与私有源码仓完全分离，绝不含游戏源码）。
 
-本仓库为「极速子午线（Meridian Rush）」的**官方纯发行分发仓库**，仅提供游戏安装包与增量更新数据，供玩家直接下载，**不包含游戏源代码**。
+## 游戏介绍（中文）
 
-## 游戏介绍
+「极速子午线（Meridian Rush）」是一款强调弯道对抗、尾流超车与漂移节奏的街机竞速游戏（Windows 10 / 11 64 位，支持键鼠与手柄）。
 
-「极速子午线（Meridian Rush）」是一款强调弯道对抗、尾流超车与漂移节奏的街机竞速游戏（Windows 10 / 11 64 位，支持键鼠与主流手柄）。
+- **7 条特色赛道入口**：子午港环线与扩容港、雪松岭山道（大 U 型发卡弯）、霓虹夜港、赤岩峡谷（洞窟隧道）、极光环雪线与樱湾海岸花园。
+- **12 台赛车 · 72 款涂装**：12 台不同操控定位的原型车与生涯解锁涂装；360° HD 展厅自由旋转预览。
+- **生涯赛事与六维车手评级**：9 场轻量生涯赛事、金/银/铜奖牌解锁、个人中心六维水平雷达图与车手昵称。
+- **多视角与纯手柄界面**：近/远/贴地追尾、第一人称座舱、引擎盖与后视 6 档镜头与参数自定义；可切换「纯手柄专属界面」，配屏幕软键盘，全程无需键鼠。
+- **中英双语界面**：内置 `简体中文 / English` 语言切换（设置 → 画质/画面 第一行）。
+- **双通道自动更新**：游戏内置自动更新器，支持国内 GitCode 与海外 GitHub 双源块级增量更新（4MB 内容寻址块，只下载变化部分，断点续传，覆盖安装保留生涯存档）。
 
-- **7 条特色赛道入口**：子午港环线与扩容港、雪松岭山道（大 U 型发卡弯）、霓虹夜港、赤岩峡谷（风蚀洞窟隧道）、极光环雪线与樱湾海岸花园。
-- **12 台赛车 · 72 款涂装**：12 台不同操控定位的原型赛车与生涯解锁涂装，配 360° HD 高清展厅自由旋转预览。
-- **生涯赛事与六维车手评级**：9 场轻量生涯赛事、金/银/铜奖牌解锁、个人中心六维水平雷达图与车手昵称自定义。
-- **多视角与纯手柄大屏界面**：多档追尾/座舱/引擎盖/后视镜头与参数自定义；支持切换纯手柄专属界面模式，配屏幕软键盘，全程手柄可玩。
-- **中英双语界面**：内置简体中文与 English 切换（设置第一行）。
-- **双通道块级自动更新**：游戏内置自动更新器，国内走 GitCode、海外走 GitHub 公开纯发行仓，4MB 内容寻址块只下载变化部分、断点续传、覆盖安装保留生涯存档；两个纯发行仓均不含游戏源代码。
+### 下载与安装（Windows）
 
-## 下载与安装
+- **最新版完整 zip 直达下载**：[RacingDemo_ship_20261229.zip](https://github.com/youngsn-yss/meridian-rush-release/releases/download/v0.4.0/RacingDemo_ship_20261229.zip)
+- **全部历史版本发行页**：https://github.com/youngsn-yss/meridian-rush-release/releases
+- **游戏内自动更新**：v0.3.0 及以上版本直接在游戏内「设置 → 系统更新」一键检查更新；海外玩家可在「更新源偏好」选「GitHub 优先（海外推荐）」或「仅 GitHub（纯发行仓）」。
 
-- GitCode 直达下载：https://gitcode.com/yqs_yss/meridian-rush-release/releases/download/v0.3.0/RacingDemo_ship_20261228.zip
-- GitHub 直达下载：https://github.com/youngsn-yss/meridian-rush-release/releases/download/v0.3.0/RacingDemo_ship_20261228.zip
+**安装 4 步**：
+1. 下载最新版 `RacingDemo_ship_*.zip`。
+2. **完整解压**到普通可写目录。若 Windows 11 双击 `play.bat` 提示「智能应用控制已阻止」，请右键原 zip →「属性」→ 勾选底部「解除锁定」→ 确定后重新解压（不要直接关闭系统智能应用控制）。
+3. 双击根目录 `play.bat`（需系统已安装 Microsoft Edge 或 Chrome）。
+4. v0.3.0 之前的老玩家请下载 zip 直接**解压覆盖**到原游戏目录（不要先删文件夹），`game/userdata` 存档自动保留。
 
-### 安装与启动（新手 4 步）
+### 更新日志摘要
 
-1. 从上方两条直达链接中任选一条下载完整 zip 安装包（国内推荐 GitCode，海外推荐 GitHub）。
-2. 将压缩包**完整解压**到普通可写目录（如桌面或 D:\Games\MeridianRush，不要直接在压缩包里双击运行）。若 Windows 11 双击 `play.bat` 弹「智能应用控制已阻止可能不安全的文件」：删掉已解压目录，**右键原 zip →「属性」→ 勾选底部「解除锁定」→ 确定后重新解压**即可（无需关闭系统智能应用控制）。
-3. 双击根目录的 **`play.bat`** 启动游戏（需系统已安装 Microsoft Edge 或 Chrome；首次进入先点击画面或按手柄任意键激活声音与手柄识别）。
-4. 从 v0.3.0 及以上旧版升级可直接在「设置 → 系统更新」一键自动更新；v0.1/v0.2 老玩家请下载 zip **直接解压覆盖**到原游戏目录（不要先删除原文件夹），生涯存档自动保留。
-
-## 更新日志
-
-本文汇总 极速子午线（Meridian Rush） 的版本更新记录，按发布时间倒序排列。
-
-### 手柄全界面交互与自动更新
-
-`2026年12月29日` · **Meridian Rush 0.3.0**
-
-**功能**
-- 新增全屏 3D 开场封面与左侧导航轨式主枢纽主页
-- 新增个人中心页面（生涯概览、六维水平雷达与段位评级、逐赛道最佳圈速与赛事战绩表、车手昵称自定义）与扩展生涯统计指标
-- 新增车库 360° 高清车模展厅（独立渲染画布、高模 LOD0、环境反射、鼠标/手柄旋转缩放与自动旋转）
-- 新增赛道选择界面与实时 3D 赛道电影运镜动态壁纸预览
-- 新增全局手柄菜单导航（方向即时响应与长按加速、A/B 确认返回、LB/RB 页签/换车/换图、X 快捷功能、设置滑块与下拉框左右调节）及底部动态手柄提示条
-- **新增本地自动更新系统**：每 6 小时自动检查正式版更新（默认开，可关）、主菜单更新横幅（一键更新 / 更新说明 / 下载页 / 24 小时后提醒 / 忽略此版本）、设置「系统更新」页签手动检查与源偏好，以及游戏内一键下载、哈希校验、自动覆盖并重启
-- 新增 GitCode 块级增量更新与 HTTP Range 断点续传：只下载本地缺失的数据块，跨版本复用未变化块；下载中断或链接签名过期自动续传
-- 新增目录外自动存档备份与恢复（防止覆盖安装、换目录或换浏览器后生涯存档读不到）
-
-**优化**
-- 赤岩峡谷岩石隧道重做为层叠砂岩山脊中的风蚀洞窟（76 m 级穿山长度、水平沉积砂岩贴图、LOD0/1 连续保留山体）
-- 全菜单背景升级为赛车在赛道上行驶 + 实时跟随运镜，替代原先静止发车点镜头
-- 菜单加入页面过渡动画、焦点发光样式、鼠标悬停同步焦点、横向焦点滚动与统一 UI 音效，并修复长条按钮白底配色不一致、提示气泡遮挡页签等细节视觉问题
-- 手柄焦点图支持跨容器访问（含主页右上角更新卡片）与方向边界顺序回绕，菜单按钮在任何界面均可纯手柄方向键走到
-- 更新包默认源为「仅 GitCode（不连 GitHub）」，更适合国内网络直连更新，不依赖可能限流的第三方开放 API
-- **移除看台合成人群欢呼声**：因实机试听合成欢呼音色不够自然、听感不佳，本版彻底关闭欢呼声音频（不占用音频资源、不会与引擎音效混叠）；看台上的观众跳跃挥手与前排啦啦队跳舞动画完整保留，下一版本计划换用真实人群录音音效
-- 替换旧版马蹄拱式岩石隧道几何（新版台地洞窟隧道不侵入赛道）
-- **从 v0.2.0 首次升级到本版**：已经发出去的 v0.2.0 旧包内还没有自动更新器，老玩家需手动下载一次本版 zip 并解压覆盖到原游戏目录（选择全部替换即可，不要先删除原文件夹里的存档目录，覆盖不会删存档）；升级完成后，后续新版本就能在游戏内直接一键更新。生涯存档向后兼容：v0.2.0 的奖牌、圈速、解锁与设置保留，新统计字段在旧档读取时自动补默认值（无需手动迁移）
-- **移除 Gitee 更新源支持**：国内更新统一走 GitCode 独立公开纯发行仓
-- **默认更新策略**：默认「仅 GitCode」不会悄悄回退去连 GitHub；只有手动选择「GitCode 优先（可回退）」或「GitHub 直连」才会访问 GitHub。GitHub 主仓为私有仓库，其 Release 附件不支持玩家匿名直接下载，国内玩家请从 GitCode 发行仓或直达链接下载本版
-
-**修复**
-- 修复比赛中按手柄 Start（9 号键）调不出暂停菜单：原因为同一轮询帧先触发暂停又触发菜单 start 点击「继续比赛」；现改为 Start 只走暂停/继续单一通道
-- 修复主界面按手柄 Start（9 号键）直接冲进比赛：原因为菜单态 start 分支去点了默认聚焦的「快速比赛」按钮；现已禁止菜单态 start 触发按钮
-- 修复赛车一直不能倒车：车辆纵向速度计算原先截断了负速度；现按带符号纵向速度在倒车区间积分，手柄 LT 与键盘 S 均可在刹停后倒至最高约 28 km/h（挡位显示 R）
-- 修复车皮 360° 预览鼠标左右拖动方向反：调整为鼠标向右拖动时车台向右旋转，惯性方向同步一致，并消除展厅车漆微闪白点与过度打滑惯性
-- 修复手柄更新进度弹窗隐藏态内联 display:flex 导致遮罩常开遮挡鼠标点击的问题
-- 修复赤岩岩石隧道分段窄 UV 造成的折角和暗红纹理问题，以及洞口构件贴图拉伸
-- 修复 KTX2 离线编码脚本在 Windows 上写死 Linux 路径与模块路径解析失败的问题，并补齐贴图字体跨平台回退
-
----
-
-### 7 赛道 12 车与生涯内容扩容
-
-`2026年12月29日` · **Meridian Rush 0.2.0**
-
-**功能**
-- **赛道扩容**：在子午港环线（CORE）基础上新增 6 个赛道入口：子午港扩容版、雪松岭山道、霓虹夜港、赤岩峡谷、极光环雪线、樱湾海岸花园，合计 7 个赛道入口
-- **车辆与涂装扩容**：由 3 台车 9 款车皮扩充至 12 台赛车、72 款涂装（每车 3 款基础 + 3 款生涯奖励涂装，支持车库换车换皮与预览试穿）
-- **生涯赛事扩容**：赛事由 6 场扩充至 9 场，采用半线性奖牌解锁（初始开放 4 场），支持竞速赛与计时赛、新手/标准/困难难度
-- **街机竞技机制**：新增完美起步、尾流蓄力爆发、连续超车与贴身缠斗横幅提示、漂移连击宽限机制
-- **实时小地图与 HUD 调整**：右上角新增实时赛道小地图（轮廓、起点、玩家朝向箭头与对手红点）；原右上角漂移计分移入左上角计时卡内
-- **看台观众与啦啦队**：全部赛道看台加入实例化观众与前排啦啦队，车辆驶近时观众跳跃挥手、啦啦队按节拍甩花球跳舞，并配有程序化人群欢呼声
-- **赤岩岩石隧道**：赤岩峡谷新增马蹄形砂岩岩石隧道替代原跨路石拱
-- **手柄深度适配**：适配 Xbox 与盖世小鸡等标准 XInput 手柄；采用流行赛车默认键位（RT 油门、LT 刹车、A 手刹、RB 氮气、Y 复位、LB 视角、Start 暂停）；新增手柄自定义重绑定与实时预览、死区、转向曲线与双马达震动开关
-
-**优化**
-- **赛道环境建模重排**：重排各扩容赛道的路侧建筑、看台、广告牌与山体，建立全局空间预留与三维 AABB 互斥机制，避免环境构件挡路、侵入跑道或与看台互相穿插，并清除跨赛道模型叠加残留
-- **画质与色彩管理**：低/中/高三档统一 ACES 色调映射与曝光基准；高画质升级 HalfFloat HDR + 4× MSAA 渲染目标与高光柔泛光，且主 pass 统计不受全屏后处理干扰
-- **氮气与渲染性能**：氮气尾焰、烟雾与火星改为池化 Points 合批，赛道/车辆切换只克隆节点并复用缓存资源，菜单与赛道就绪阶段预热材质与着色器
-- **起步与复位安全**：玩家脱困与 AI 复位会寻找不与其它车辆重叠的安全落点，减少复位后原地叠车
-- **移除内容**：移除赤岩峡谷与看台发生模型重叠的旧石拱，替换为岩石隧道
-- **存档与设置兼容**：旧版生涯存档与设置键保持不变并自动向后兼容（旧音量 volume 字段自动迁移），已解锁的赛事与涂装保留；损坏存档自动备份后载入默认档
-- **手柄使用提示**：受浏览器安全策略限制，每次启动游戏后需先在窗口点击一次或按一下手柄任意键，浏览器才会向游戏提供手柄数据
-
-**修复**
-- 画质调高变暗：修复调高画质档位后屏幕只变暗、画质提升不明显的问题，三档亮度保持一致
-- 氮气首次喷射卡顿：修复首次开启氮气时因材质/着色器集中编译和点光源数量变化引发的整场景重编译卡顿
-- 雪松岭上坡卡停：修复雪松岭山道中后段上坡时底盘碰撞盒底离地过低、在上坡面铲地导致车辆难以通过的问题
-- 跨赛道切换残留：修复连续切换赛道时旧赛道 GLB 根节点残留叠加、迟到异步挂载串台与共享资源误释放问题
-- 复位叠车：修复车辆/AI 沿中心线原地复位造成车与车重叠（间距过小）的问题
-- 手柄左右反打与菜单导航：修复手柄左摇杆向右推却向左打方向的符号错误；修复手柄菜单导航事件参数未透传导致摇杆/十字键与 A/B 菜单操作失效的问题（定型补全）
-- Windows 打包与离线编码工具兼容性：打包脚本改用跨平台目录复制，消除 Windows 下 fs.cpSync 导致的退出码 127 静默失败；离线 meshopt 编码器改为跨平台模块路径查找
-
----
-
-### 港口环线垂直切片与首发体验
-
-`2026年12月29日` · **Meridian Rush 0.1.0**
-
+| 版本 | 发布日期 | 更新摘要 |
+| --- | --- | --- |
+| `v0.4.0` | 2026-12-29 | 直达下载链接 · - GitCode 直达下载：https://gitcode.com/yqs_yss/meridian-rush-release/releases/dow… |
 
 ---
 
 ## About Meridian Rush (English)
 
-**Meridian Rush** is an arcade 3D racing game for **Windows 10 / 11 (64-bit)** with keyboard/mouse and gamepad support (including a controller-only Big-Picture-style interface and on-screen keyboard). It features 7 tracks with U-shaped hairpins, 12 cars with 72 liveries, career medals and driver rating, and a Simplified Chinese / **English** UI toggle in Settings.
+**Meridian Rush** is an arcade-style 3D racing game focused on cornering duels, slipstream overtakes, and drift rhythm for **Windows 10 / 11 (64-bit)**, with full keyboard/mouse and gamepad support.
 
-**Download**: use either direct zip link above (**GitCode** for mainland China or **GitHub** for global players), extract completely (if Windows Smart App Control blocks `play.bat`, right-click the zip → *Properties* → check **Unblock**, then re-extract), and double-click **`play.bat`** (requires Microsoft Edge or Chrome). No game source code is hosted in this release repository.
+### Highlights
+
+- **7 circuits & hairpin circuits**: Harbor loops, Cedar Ridge mountain hairpins, Neon Harbor night hairpins, Amber Canyon with sandstone tunnel, Aurora Snowline, and Sakura Bay.
+- **12 cars · 72 liveries** with a 360° HD showroom.
+- **Career events & 6-axis driver rating**: medals unlock new events and liveries; detailed career telemetry and skill radar.
+- **6 camera views & Gamepad-only UI**: near/far/low chase, first-person cockpit, hood and rear view with custom camera offsets; dedicated controller-only interface mode with an on-screen virtual keyboard so no mouse/keyboard is required. **English & Simplified Chinese UI** switchable in Settings.
+
+### Download & Play
+
+1. **[Download the latest full zip](https://github.com/youngsn-yss/meridian-rush-release/releases/download/v0.4.0/RacingDemo_ship_20261229.zip)** or visit **[All Releases](https://github.com/youngsn-yss/meridian-rush-release/releases)**.
+2. Extract the zip completely to a writable folder (if Windows Smart App Control blocks `play.bat`, right-click the downloaded zip → *Properties* → check **Unblock** → apply, then extract again).
+3. Double-click **`play.bat`** (requires Microsoft Edge or Chrome installed).
+4. Built-in auto-updater: v0.3.0+ players can update in-game from **Settings → System Update** (choose **GitHub first** for the fastest overseas route).
+
+> Feedback inside the game (`F8` key or the **Feedback** button on the main menu / pause screen) automatically includes version, track, and device diagnostics.
+
+## 运行环境 / Requirements
+
+- Windows 10 / 11 64-bit, GPU with WebGL2 (hardware acceleration enabled).
+- Microsoft Edge or Google Chrome.
+- Optional standard XInput gamepad (press any gamepad button once after launch to activate).
+- ~3 GB free disk space recommended.
